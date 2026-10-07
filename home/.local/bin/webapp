@@ -1,0 +1,3 @@
+#!/bin/bash
+# Open any website as its own app-style window.
+exec chromium --app="$1"

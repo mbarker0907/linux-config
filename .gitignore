@@ -1,0 +1,14 @@
+# Secrets / credentials
+**/hosts.yml
+**/*.key
+**/*.pem
+**/private-keys-v1.d/
+
+# Editor / OS junk
+**/.DS_Store
+**/*~
+**/*.swp
+**/*.swo
+
+# Generated data
+**/.cache/
