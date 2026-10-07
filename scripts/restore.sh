@@ -16,12 +16,16 @@ echo "==> Restoring system configuration..."
 "$REPO_DIR/scripts/restore-system.sh"
 
 echo
-echo "==> Enabling services..."
-"$REPO_DIR/scripts/enable-services.sh"
-
-echo
 echo "==> Restoring user configuration..."
 "$REPO_DIR/scripts/restore-user.sh"
+
+echo
+echo "==> Applying firewall rules..."
+"$REPO_DIR/system/ufw/rules.sh"
+
+echo
+echo "==> Enabling services..."
+"$REPO_DIR/scripts/enable-services.sh"
 
 echo
 echo "========================================"
