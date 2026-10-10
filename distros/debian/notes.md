@@ -25,3 +25,6 @@
 
 ## Boot
 - UEFI boot order has `debian` first. GRUB also lists the old Fedora. Arch boots through systemd-boot entries; Limine is not set up yet.
+<LeftMouse>## Speakers
+- Laptop speakers don't work on Debian yet. `firmware-misc-nonfree` installed and the TAS2781 firmware errors in dmesg went away, but there is still no sound. Not solved; headset and HDMI audio work. Arch's speakers worked.
+- `packages.txt` is built from /var/log/apt/history.log (only `apt install` commands I typed).

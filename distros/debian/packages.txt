@@ -1,3 +1,4 @@
+apt-file
 bat
 blueman
 btop
@@ -6,6 +7,7 @@ chromium
 eza
 fd-find
 firefox-esr
+firmware-misc-nonfree
 fzf
 gh
 git
