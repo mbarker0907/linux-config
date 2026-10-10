@@ -28,3 +28,9 @@
 <LeftMouse>## Speakers
 - Laptop speakers don't work on Debian yet. `firmware-misc-nonfree` installed and the TAS2781 firmware errors in dmesg went away, but there is still no sound. Not solved; headset and HDMI audio work. Arch's speakers worked.
 - `packages.txt` is built from /var/log/apt/history.log (only `apt install` commands I typed).
+
+## Network (2026-10-10)
+- Tailscale name `dell-debian`, IP `100.67.57.7` (new device; Arch is `archlinux` / `100.64.62.27`, same hardware, one OS at a time).
+- Same Dell MAC and reserved local IP `192.168.0.96` as Arch.
+- SSH server installed (service `ssh`), no `ufw` (nftables only), no SSH key yet (`ssh-keygen`, then `ssh-copy-id` to the others).
+- TODO: copy this into homelab_network_reference.md from Arch.
