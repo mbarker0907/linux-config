@@ -65,6 +65,11 @@ local menu        = "hyprlauncher"
   --  hl.exec_cmd("lan-mouse daemon")
 --end)
 
+-- Start the wallpaper daemon (reads ~/.config/hypr/hyprpaper.conf)
+hl.on("hyprland.start", function ()
+  hl.exec_cmd("hyprpaper")
+end)
+
 
 
 -------------------------------
