@@ -299,11 +299,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
-hl.bind(mainMod .. " + SHIFT + V", hl.dsp.window.float({ action = "toggle" }))  
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
-hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
-hl.bind(mainMod .. " + SHIFT + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 
  -- Universal copy / paste (works in terminals and browsers)
 --hl.bind(mainMod .. " + C", hl.dsp.send_shortcut({ mods = "CTRL",  key = "Insert", window = "activewindow" }))
@@ -312,14 +308,13 @@ hl.bind(mainMod .. " + SHIFT + J", hl.dsp.layout("togglesplit"))    -- dwindle o
 -- Claude on the portrait monitor (workspace 6)
 hl.bind(mainMod .. " + SHIFT + A", function()
     hl.dispatch(hl.dsp.focus({ workspace = 6 }))
-    hl.dispatch(hl.dsp.exec_cmd("/home/mike/.local/bin/webapp https://claude.ai"))
+    hl.dispatch(hl.dsp.exec_cmd("chromium --profile-directory=Default --app-id=fmpnliohjhemenmnlpbfagaolkdacoja"))
 end)
 
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("/usr/bin/blueman-manager"))
 hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd("/usr/bin/pavucontrol"))
 
 --VoxType
-hl.bind("F9", hl.dsp.exec_cmd("voxtype record toggle"))
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + H",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
@@ -338,15 +333,11 @@ hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("~/.local/bin/es-de"))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd('chromium --app="https://web.whatsapp.com/" --no-first-run --no-default-browser-check'))
 
 --ChatGPT
-hl.bind(mainMod .. " + SHIFT + H", hl.dsp.exec_cmd('chromium --app="https://chatgpt.com/c/6abde899-6c78-83eb-a7e6-025f76f73fc3" --no-first-run --no-default-browser-check'))
 --Linux Foundation Introduction to Linux LFS101
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd('chromium --app="https://trainingportal.linuxfoundation.org/learn/course/introduction-to-linux-lfs101" --no-first-run'))
 
 
 --Calibre (book library)
-hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("calibre")) 
-hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exec_cmd("/home/mike/.local/bin/webapp https://www.google.com/maps"))
-hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd("/home/mike/.local/bin/webapp https://earth.google.com/web/"))
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
 for i = 1, 10 do
@@ -360,8 +351,6 @@ hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("magic"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 
 -- Scroll through existing workspaces with mainMod + scroll
-hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
-hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
@@ -374,21 +363,13 @@ hl.bind(mainMod .. " + SHIFT + U", function()
 end)
 
 -- Launch Apps
-hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("firefox"))
 
 -- Laptop multimedia keys for volume and LCD brightness
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"), { locked = true, repeating = true })
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),      { locked = true, repeating = true })
 hl.bind("XF86AudioMute",        hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"),     { locked = true, repeating = true })
-hl.bind("XF86AudioMicMute",     hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"),   { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessUp",  hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"),                  { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessDown",hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"),                  { locked = true, repeating = true })
 
 -- Requires playerctl
-hl.bind("XF86AudioNext",  hl.dsp.exec_cmd("playerctl next"),       { locked = true })
-hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
-hl.bind("XF86AudioPlay",  hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
-hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = true })
 
 
 --------------------------------
@@ -490,36 +471,6 @@ hl.window_rule({
     workspace  = "10",
 })
 
--- Local AI helper: Super+I slides in a terminal chatting with linuxhelp (Gemma)
-hl.workspace_rule({
-    workspace        = "special:llm",
-    on_created_empty = "kitty --class llmhelp -e ollama run linuxhelp --think=false",
-})
--- Deeper AI guide: Super+Shift+I for history, philosophy and the "why" (sage, thinking on)
-hl.workspace_rule({
-    workspace        = "special:sage",
-    on_created_empty = "kitty --class llmsage -e ollama run sage",
-})
-
-hl.window_rule({
-    name   = "llm-sage",
-    match  = { class = "^llmsage$" },
-    float  = true,
-    size   = {"monitor_w * 0.5", "monitor_h * 0.7"},
-    center = true,
-})
-
-hl.bind(mainMod .. " + SHIFT + I", hl.dsp.workspace.toggle_special("sage"))
-
-hl.window_rule({
-    name   = "llm-helper",
-    match  = { class = "^llmhelp$" },
-    float  = true,
-    size   = {"monitor_w * 0.5", "monitor_h * 0.6"},
-    center = true,
-})
-
-hl.bind(mainMod .. " + I", hl.dsp.workspace.toggle_special("llm"))
 
  -- Main monitor: workspaces 1-5 (left hand)
 for i = 1, 5 do
