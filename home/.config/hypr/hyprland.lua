@@ -326,7 +326,19 @@ hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + K",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + J",  hl.dsp.focus({ direction = "down" }))
 
- hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
+
+
+-- Cheat sheet popup (Super + /): / searches, q closes
+hl.bind(mainMod .. " + slash", hl.dsp.exec_cmd("kitty --class cheatsheet -e less -i /home/mike/linux-config/cheatsheet.md"))
+
+hl.window_rule({
+    name   = "cheatsheet",
+    match  = { class = "^cheatsheet$" },
+    float  = true,
+    size   = {"monitor_w * 0.6", "monitor_h * 0.8"},
+    center = true,
+})
 
 --Applications
 
