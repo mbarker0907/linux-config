@@ -1,0 +1,79 @@
+/* Tokyo Night for Kiwix (offline Wikipedia)
+   Stylus: Applies to -> URL prefix -> http://localhost:8080 */
+
+:root {
+  --tn-bg:     #1a1b26;  /* page background */
+  --tn-bg-alt: #24283b;  /* tables, code, inputs */
+  --tn-fg:     #c0caf5;  /* main text */
+  --tn-muted:  #565f89;  /* captions, borders */
+  --tn-border: #3b4261;
+  --tn-blue:   #7aa2f7;  /* links, h2 */
+  --tn-purple: #bb9af7;  /* visited links, h1 */
+  --tn-cyan:   #7dcfff;  /* h3+ */
+  --tn-green:  #9ece6a;  /* code */
+}
+
+/* 1. Base page colours */
+html, body {
+  background: var(--tn-bg) !important;
+  color: var(--tn-fg) !important;
+  scrollbar-color: var(--tn-muted) var(--tn-bg);
+}
+
+/* 2. Blanket reset: strip Wikipedia's hard-coded light colours */
+body * {
+  background-color: transparent !important;
+  color: inherit !important;
+  border-color: var(--tn-border) !important;
+}
+
+/* 3. Add colour back on purpose */
+body a           { color: var(--tn-blue) !important; }
+body a:visited   { color: var(--tn-purple) !important; }
+body a:hover     { color: var(--tn-cyan) !important; }
+
+body h1          { color: var(--tn-purple) !important; }
+body h2          { color: var(--tn-blue) !important; }
+body h3, body h4,
+body h5, body h6 { color: var(--tn-cyan) !important; }
+
+/* Tables, infoboxes, navboxes */
+body th,
+body caption,
+body table.infobox,
+body .infobox-above,
+body .navbox-title,
+body .navbox-group {
+  background-color: var(--tn-bg-alt) !important;
+}
+
+/* Code */
+body pre, body code, body kbd, body tt {
+  background-color: var(--tn-bg-alt) !important;
+  color: var(--tn-green) !important;
+}
+
+/* Search boxes and buttons (Kiwix toolbar) */
+body input, body select, body textarea, body button {
+  background-color: var(--tn-bg-alt) !important;
+  color: var(--tn-fg) !important;
+}
+
+/* Small grey text: captions, references */
+body .thumbcaption, body figcaption,
+body .reference-text, body small {
+  color: var(--tn-muted) !important;
+}
+
+/* Maths formulas are images with black text: flip them to light */
+body img.mwe-math-fallback-image-inline,
+body img.mwe-math-fallback-image-display,
+body .mwe-math-element img {
+  filter: invert(0.85) hue-rotate(180deg);
+}
+
+/* Selected text */
+::selection {
+  background: var(--tn-blue);
+  color: var(--tn-bg);
+}

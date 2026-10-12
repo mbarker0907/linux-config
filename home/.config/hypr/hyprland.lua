@@ -38,7 +38,6 @@ hl.monitor({
     scale    = "auto",
 })
 
-
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
@@ -283,7 +282,11 @@ end)
 
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd('chromium --app="https://web.whatsapp.com/" --no-first-run --no-default-browser-check'))
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd('chromium --app="https://trainingportal.linuxfoundation.org/learn/course/introduction-to-linux-lfs101" --no-first-run'))
-
+-- Offline Wikipedia on the portrait monitor (workspace 7)
+hl.bind(mainMod .. " + SHIFT + K", function()
+    hl.dispatch(hl.dsp.focus({ workspace = 7 }))
+    hl.dispatch(hl.dsp.exec_cmd("firefox -P kiwix --no-remote --kiosk http://localhost:8080"))
+end)
 -- System tools: Bluetooth and audio mixer
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("/usr/bin/blueman-manager"))
 hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd("/usr/bin/pavucontrol"))
