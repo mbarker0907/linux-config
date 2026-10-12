@@ -1,4 +1,4 @@
-------------------
+
 ---- MONITORS ----
 ------------------
 
@@ -14,7 +14,7 @@ hl.monitor({
 
 -- Portrait monitor (Dell), rotated 90 degrees
 hl.monitor({
-    output    = "DP-1",
+    output    = "DP-2",
     mode      = "preferred",
     position  = "1920x-400",
     scale     = "auto",
@@ -32,7 +32,7 @@ hl.monitor({
 
 -- TV: 1080p at 60 Hz (smooth for games; 4K here only runs at 30 Hz)
 hl.monitor({
-    output   = "DP-2",
+    output   = "DP-1",
     mode     = "1920x1080@60.00Hz",
     position = "3000x0",
     scale    = "auto",
@@ -278,7 +278,7 @@ hl.bind(mainMod .. " + slash", hl.dsp.exec_cmd("kitty --class cheatsheet -e less
 -- Claude on the portrait monitor (workspace 6)
 hl.bind(mainMod .. " + SHIFT + A", function()
     hl.dispatch(hl.dsp.focus({ workspace = 6 }))
-    hl.dispatch(hl.dsp.exec_cmd("chromium --profile-directory=Default --app-id=fmpnliohjhemenmnlpbfagaolkdacoja"))
+    hl.dispatch(hl.dsp.exec_cmd('chromium --app="https://claude.ai" --no-first-run'))
 end)
 
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd('chromium --app="https://web.whatsapp.com/" --no-first-run --no-default-browser-check'))
@@ -421,8 +421,8 @@ end
 
 -- Portrait monitor: workspaces 6-9 (right hand)
 for i = 6, 9 do
-    hl.workspace_rule({ workspace = tostring(i), monitor = "DP-1", default = (i == 6) })
+    hl.workspace_rule({ workspace = tostring(i), monitor = "DP-2", default = (i == 6) })
 end
 
 -- TV: workspace 10 (Super+0), home of the game center
-hl.workspace_rule({ workspace = "10", monitor = "DP-2", default = true })
+hl.workspace_rule({ workspace = "10", monitor = "DP-1", default = true })
