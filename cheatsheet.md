@@ -154,4 +154,5 @@ Super+T  Bluetooth          Super+Y  audio mixer
 Super+Shift+A  Claude       Super+Shift+W  WhatsApp
 Super+Shift+L  LFS101       Super+Shift+U  Warren
 Super+right-drag  resize    Super+left-drag  move (with the mouse)
+Super+/  this cheat sheet
 ```
