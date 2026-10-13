@@ -61,6 +61,7 @@ local menu     = "hyprlauncher"
 -- Start the wallpaper daemon (reads ~/.config/hypr/hyprpaper.conf)
 hl.on("hyprland.start", function ()
     hl.exec_cmd("hyprpaper")
+    hl.exec_cmd("iio-hyprland")  -- rotate the laptop panel (eDP-1) with the tilt sensor
 end)
 
 
