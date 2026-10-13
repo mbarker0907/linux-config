@@ -1,0 +1,20 @@
+// Tablet button: a single floating button on the laptop panel
+// that shows/hides the on-screen keyboard (wvkbd).
+{
+    "name": "tablet",
+    "output": "eDP-1",          // laptop panel only
+    "layer": "top",             // drawn above windows
+    "position": "right",        // right edge, where the thumb rests
+    "exclusive": false,         // float over windows, don't reserve space
+    "width": 44,
+    "height": 44,
+    "margin-right": 4,
+
+    "modules-center": ["custom/keyboard"],
+
+    "custom/keyboard": {
+        "format": "⌨",
+        "tooltip": false,
+        "on-click": "pkill -RTMIN wvkbd-mobintl"
+    }
+}

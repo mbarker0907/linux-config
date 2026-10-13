@@ -1,0 +1,13 @@
+/* No bar background: only the button is visible */
+window#waybar {
+    background: transparent;
+}
+
+/* The button: Borland blue with yellow symbol */
+#custom-keyboard {
+    background: #0000a3;
+    color: #ffff4d;
+    font-size: 22px;
+    border-radius: 10px;
+    padding: 2px 8px;
+}
