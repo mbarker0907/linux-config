@@ -1,0 +1,16 @@
+/* Kiwix theme: Flat (generated from kitty's Flat theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #002240;
+  --tn-bg-alt: #032f42;
+  --tn-fg: #2bc45d;
+  --tn-muted: #349e65;
+  --tn-border: #0b4a47;
+  --tn-blue: #35b286;
+  --tn-purple: #2bc45d;
+  --tn-cyan: #e5bd0c;
+  --tn-green: #32a448;
+}
+
+::selection { background: #782b9c; color: #002240; }

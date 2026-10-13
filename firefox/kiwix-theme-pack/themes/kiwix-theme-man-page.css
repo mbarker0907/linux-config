@@ -1,0 +1,23 @@
+/* Kiwix theme: Man Page (generated from kitty's Man Page theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #fef49c;
+  --tn-bg-alt: #eae090;
+  --tn-fg: #000000;
+  --tn-muted: #4c492f;
+  --tn-border: #beb775;
+  --tn-blue: #0000b2;
+  --tn-purple: #b200b2;
+  --tn-cyan: #6b6b00;
+  --tn-green: #007d00;
+}
+
+/* Light theme: keep maths formulas dark (undo the base's inversion). */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection { background: #a4c9cd; color: #fef49c; }

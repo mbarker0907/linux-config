@@ -1,0 +1,16 @@
+/* Kiwix theme: Red Sands (generated from kitty's Red Sands theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #79241d;
+  --tn-bg-alt: #81322a;
+  --tn-fg: #e2d8c1;
+  --tn-muted: #c8ab9b;
+  --tn-border: #935146;
+  --tn-blue: #54ffff;
+  --tn-purple: #d6c8a7;
+  --tn-cyan: #e6af00;
+  --tn-green: #33c833;
+}
+
+::selection { background: #a4a390; color: #79241d; }

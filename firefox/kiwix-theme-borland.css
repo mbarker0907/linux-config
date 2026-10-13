@@ -1,0 +1,15 @@
+/* Kiwix theme: Borland
+   Classic DOS-IDE blue. Bright, saturated background hides backlight bleed.
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg:     #0000a3;  /* Borland blue (from kitty's Borland theme) */
+  --tn-bg-alt: #0000c8;  /* tables, code */
+  --tn-fg:     #eeeeee;  /* body text */
+  --tn-muted:  #c6c4fd;  /* captions */
+  --tn-border: #5c5cff;
+  --tn-blue:   #96cafd;  /* links */
+  --tn-purple: #ff73fd;  /* visited links, h1 */
+  --tn-cyan:   #ffff4d;  /* h3+ : Borland yellow */
+  --tn-green:  #a7ff60;  /* code */
+}

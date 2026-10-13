@@ -1,0 +1,23 @@
+/* Kiwix theme: everforest light medium (generated from kitty's everforest light medium theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #fdf6e3;
+  --tn-bg-alt: #efe9d8;
+  --tn-fg: #4a555b;
+  --tn-muted: #6d7170;
+  --tn-border: #d0cec1;
+  --tn-blue: #2e769e;
+  --tn-purple: #5c6a72;
+  --tn-cyan: #287d5d;
+  --tn-green: #637101;
+}
+
+/* Light theme: keep maths formulas dark (undo the base's inversion). */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection { background: #eaedc8; color: #829181; }

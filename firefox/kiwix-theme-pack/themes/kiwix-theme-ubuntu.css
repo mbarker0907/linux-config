@@ -1,0 +1,16 @@
+/* Kiwix theme: Ubuntu (generated from kitty's Ubuntu theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #300a24;
+  --tn-bg-alt: #3f1c34;
+  --tn-fg: #eeeeec;
+  --tn-muted: #b5aab0;
+  --tn-border: #604356;
+  --tn-blue: #729fcf;
+  --tn-purple: #ad7fa8;
+  --tn-cyan: #fce94f;
+  --tn-green: #8ae234;
+}
+
+::selection { background: #b4d5ff; color: #300a24; }

@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Theme: Ubuntu",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Ubuntu (generated from kitty's Ubuntu theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #300a24;\n  --tn-bg-alt: #3f1c34;\n  --tn-fg: #eeeeec;\n  --tn-muted: #b5aab0;\n  --tn-border: #604356;\n  --tn-blue: #729fcf;\n  --tn-purple: #ad7fa8;\n  --tn-cyan: #fce94f;\n  --tn-green: #8ae234;\n}\n\n::selection { background: #b4d5ff; color: #300a24; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Tomorrow Night Blue",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Tomorrow Night Blue (generated from kitty's Tomorrow Night Blue theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #002450;\n  --tn-bg-alt: #14355e;\n  --tn-fg: #fffefe;\n  --tn-muted: #b2bdca;\n  --tn-border: #405a7c;\n  --tn-blue: #badaff;\n  --tn-purple: #ebbaff;\n  --tn-cyan: #ffedac;\n  --tn-green: #d0f0a8;\n}\n\n::selection { background: #003e8e; color: #002450; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Cobalt2",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Cobalt2 (generated from kitty's Cobalt2 theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #193549;\n  --tn-bg-alt: #2b4558;\n  --tn-fg: #ffffff;\n  --tn-muted: #bac2c8;\n  --tn-border: #526876;\n  --tn-blue: #00aaff;\n  --tn-purple: #ee80e1;\n  --tn-cyan: #ff9a00;\n  --tn-green: #88ff88;\n}\n\n::selection { background: #185294; color: #ffffff; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Ocean",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Ocean (generated from kitty's Ocean theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #214fbc;\n  --tn-bg-alt: #335dc1;\n  --tn-fg: #ffffff;\n  --tn-muted: #bfcdec;\n  --tn-border: #587bcd;\n  --tn-blue: #00e5e5;\n  --tn-purple: #ffffff;\n  --tn-cyan: #e5e500;\n  --tn-green: #66e866;\n}\n\n::selection { background: #216dff; color: #214fbc; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Grass",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Grass (generated from kitty's Grass theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #12773d;\n  --tn-bg-alt: #25824d;\n  --tn-fg: #ffffff;\n  --tn-muted: #dbeae2;\n  --tn-border: #4d996e;\n  --tn-blue: #54ffff;\n  --tn-purple: #fff0a4;\n  --tn-cyan: #54ffff;\n  --tn-green: #ccf1cc;\n}\n\n::selection { background: #b64825; color: #12773d; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: C64",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: C64 (generated from kitty's C64 theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #40318d;\n  --tn-bg-alt: #4f4195;\n  --tn-fg: #f7f7f7;\n  --tn-muted: #c0bcd7;\n  --tn-border: #6e62a8;\n  --tn-blue: #6fbac0;\n  --tn-purple: #aea5dc;\n  --tn-cyan: #bfce72;\n  --tn-green: #88bc80;\n}\n\n::selection { background: #7869c4; color: #40318d; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Red Sands",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Red Sands (generated from kitty's Red Sands theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #79241d;\n  --tn-bg-alt: #81322a;\n  --tn-fg: #e2d8c1;\n  --tn-muted: #c8ab9b;\n  --tn-border: #935146;\n  --tn-blue: #54ffff;\n  --tn-purple: #d6c8a7;\n  --tn-cyan: #e6af00;\n  --tn-green: #33c833;\n}\n\n::selection { background: #a4a390; color: #79241d; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Flat",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Flat (generated from kitty's Flat theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #002240;\n  --tn-bg-alt: #032f42;\n  --tn-fg: #2bc45d;\n  --tn-muted: #349e65;\n  --tn-border: #0b4a47;\n  --tn-blue: #35b286;\n  --tn-purple: #2bc45d;\n  --tn-cyan: #e5bd0c;\n  --tn-green: #32a448;\n}\n\n::selection { background: #782b9c; color: #002240; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Nord",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Nord (generated from kitty's Nord theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #2e3440;\n  --tn-bg-alt: #3c424e;\n  --tn-fg: #d8dee9;\n  --tn-muted: #a5abb6;\n  --tn-border: #585e6a;\n  --tn-blue: #81a1c1;\n  --tn-purple: #d8dee9;\n  --tn-cyan: #ebcb8b;\n  --tn-green: #a3be8c;\n}\n\n::selection { background: #434c5e; color: #d8dee9; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: everforest dark medium",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: everforest dark medium (generated from kitty's everforest dark medium theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #2d353b;\n  --tn-bg-alt: #3a4144;\n  --tn-fg: #d3c6aa;\n  --tn-muted: #a6a08f;\n  --tn-border: #565957;\n  --tn-blue: #7fbbb3;\n  --tn-purple: #d699b6;\n  --tn-cyan: #dbbc7f;\n  --tn-green: #a7c080;\n}\n\n::selection { background: #505a60; color: #9da9a0; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Catppuccin-Frappe",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Catppuccin-Frappe (generated from kitty's Catppuccin-Frappe theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #303446;\n  --tn-bg-alt: #3c4054;\n  --tn-fg: #c6d0f5;\n  --tn-muted: #99a1c0;\n  --tn-border: #565b72;\n  --tn-blue: #8caaee;\n  --tn-purple: #f4b8e4;\n  --tn-cyan: #e5c890;\n  --tn-green: #a6d189;\n}\n\n::selection { background: #f2d5cf; color: #303446; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Seafoam Pastel",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Seafoam Pastel (generated from kitty's Seafoam Pastel theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #243335;\n  --tn-bg-alt: #324142;\n  --tn-fg: #d3e6d3;\n  --tn-muted: #9eb0a4;\n  --tn-border: #50605c;\n  --tn-blue: #79c3cf;\n  --tn-purple: #d6b2a0;\n  --tn-cyan: #fae69c;\n  --tn-green: #98d9aa;\n}\n\n::selection { background: #ffffff; color: #243335; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Zenburn",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Zenburn (generated from kitty's Zenburn theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #3f3f3f;\n  --tn-bg-alt: #4c4c4a;\n  --tn-fg: #dcdccc;\n  --tn-muted: #adada2;\n  --tn-border: #666662;\n  --tn-blue: #94bff3;\n  --tn-purple: #ec93d3;\n  --tn-cyan: #dfcf9f;\n  --tn-green: #c3bf9f;\n}\n\n::selection { background: #21322f; color: #3f3f3f; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: gruvbox-dark-soft",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: gruvbox-dark-soft (generated from kitty's gruvbox-dark-soft theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #32302f;\n  --tn-bg-alt: #413e39;\n  --tn-fg: #ebdbb2;\n  --tn-muted: #b3a88b;\n  --tn-border: #605b50;\n  --tn-blue: #83a598;\n  --tn-purple: #d3869b;\n  --tn-cyan: #fabd2f;\n  --tn-green: #b8bb26;\n}\n\n::selection { background: #d65d0e; color: #ebdbb2; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Novel",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Novel (generated from kitty's Novel theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #dfdbc3;\n  --tn-bg-alt: #d2ccb6;\n  --tn-fg: #3b2322;\n  --tn-muted: #6c5a52;\n  --tn-border: #b6ad9b;\n  --tn-blue: #0000cc;\n  --tn-purple: #3b2322;\n  --tn-cyan: #006598;\n  --tn-green: #007000;\n}\n\n/* Light theme: keep maths formulas dark (undo the base's inversion). */\nhtml:root body img.mwe-math-fallback-image-inline,\nhtml:root body img.mwe-math-fallback-image-display,\nhtml:root body .mwe-math-element img {\n  filter: none !important;\n}\n\n::selection { background: #a4a390; color: #dfdbc3; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Solarized Light",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Solarized Light (generated from kitty's Solarized Light theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #fdf6e3;\n  --tn-bg-alt: #eee9d8;\n  --tn-fg: #47565c;\n  --tn-muted: #6b7270;\n  --tn-border: #d0cec1;\n  --tn-blue: #2076b2;\n  --tn-purple: #c8337b;\n  --tn-cyan: #5b6f76;\n  --tn-green: #586e75;\n}\n\n/* Light theme: keep maths formulas dark (undo the base's inversion). */\nhtml:root body img.mwe-math-fallback-image-inline,\nhtml:root body img.mwe-math-fallback-image-display,\nhtml:root body .mwe-math-element img {\n  filter: none !important;\n}\n\n::selection { background: #eee8d5; color: #586e75; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: gruvbox-light",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: gruvbox-light (generated from kitty's gruvbox-light theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #fbf1c7;\n  --tn-bg-alt: #ece2bb;\n  --tn-fg: #3c3836;\n  --tn-muted: #6f6a5d;\n  --tn-border: #cbc3a3;\n  --tn-blue: #076678;\n  --tn-purple: #8f3f71;\n  --tn-cyan: #3f7554;\n  --tn-green: #736e0d;\n}\n\n/* Light theme: keep maths formulas dark (undo the base's inversion). */\nhtml:root body img.mwe-math-fallback-image-inline,\nhtml:root body img.mwe-math-fallback-image-display,\nhtml:root body .mwe-math-element img {\n  filter: none !important;\n}\n\n::selection { background: #d65d0e; color: #3c3836; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: everforest light medium",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: everforest light medium (generated from kitty's everforest light medium theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #fdf6e3;\n  --tn-bg-alt: #efe9d8;\n  --tn-fg: #4a555b;\n  --tn-muted: #6d7170;\n  --tn-border: #d0cec1;\n  --tn-blue: #2e769e;\n  --tn-purple: #5c6a72;\n  --tn-cyan: #287d5d;\n  --tn-green: #637101;\n}\n\n/* Light theme: keep maths formulas dark (undo the base's inversion). */\nhtml:root body img.mwe-math-fallback-image-inline,\nhtml:root body img.mwe-math-fallback-image-display,\nhtml:root body .mwe-math-element img {\n  filter: none !important;\n}\n\n::selection { background: #eaedc8; color: #829181; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Catppuccin-Latte",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Catppuccin-Latte (generated from kitty's Catppuccin-Latte theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #eff1f5;\n  --tn-bg-alt: #e2e4ea;\n  --tn-fg: #4c4f69;\n  --tn-muted: #6a6d7d;\n  --tn-border: #c6c8d2;\n  --tn-blue: #1c61e9;\n  --tn-purple: #4c4f69;\n  --tn-cyan: #12757a;\n  --tn-green: #307820;\n}\n\n/* Light theme: keep maths formulas dark (undo the base's inversion). */\nhtml:root body img.mwe-math-fallback-image-inline,\nhtml:root body img.mwe-math-fallback-image-display,\nhtml:root body .mwe-math-element img {\n  filter: none !important;\n}\n\n::selection { background: #dc8a78; color: #eff1f5; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: rose-pine-dawn",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: rose-pine-dawn (generated from kitty's rose-pine-dawn theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #faf4ed;\n  --tn-bg-alt: #ede7e3;\n  --tn-fg: #534e73;\n  --tn-muted: #716d81;\n  --tn-border: #d0cbce;\n  --tn-blue: #45767f;\n  --tn-purple: #575279;\n  --tn-cyan: #965b58;\n  --tn-green: #286983;\n}\n\n/* Light theme: keep maths formulas dark (undo the base's inversion). */\nhtml:root body img.mwe-math-fallback-image-inline,\nhtml:root body img.mwe-math-fallback-image-display,\nhtml:root body .mwe-math-element img {\n  filter: none !important;\n}\n\n::selection { background: #dfdad9; color: #575279; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: Man Page",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: Man Page (generated from kitty's Man Page theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #fef49c;\n  --tn-bg-alt: #eae090;\n  --tn-fg: #000000;\n  --tn-muted: #4c492f;\n  --tn-border: #beb775;\n  --tn-blue: #0000b2;\n  --tn-purple: #b200b2;\n  --tn-cyan: #6b6b00;\n  --tn-green: #007d00;\n}\n\n/* Light theme: keep maths formulas dark (undo the base's inversion). */\nhtml:root body img.mwe-math-fallback-image-inline,\nhtml:root body img.mwe-math-fallback-image-display,\nhtml:root body .mwe-math-element img {\n  filter: none !important;\n}\n\n::selection { background: #a4c9cd; color: #fef49c; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theme: flexoki light",
+    "enabled": false,
+    "sections": [
+      {
+        "code": "/* Kiwix theme: flexoki light (generated from kitty's flexoki light theme)\n   Needs the \"Kiwix Base\" style switched on too.\n   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */\nhtml:root {\n  --tn-bg: #fffcf0;\n  --tn-bg-alt: #ece9de;\n  --tn-fg: #100f0f;\n  --tn-muted: #585652;\n  --tn-border: #c3c1b8;\n  --tn-blue: #205ea6;\n  --tn-purple: #a02f6f;\n  --tn-cyan: #227c75;\n  --tn-green: #617a0a;\n}\n\n/* Light theme: keep maths formulas dark (undo the base's inversion). */\nhtml:root body img.mwe-math-fallback-image-inline,\nhtml:root body img.mwe-math-fallback-image-display,\nhtml:root body .mwe-math-element img {\n  filter: none !important;\n}\n\n::selection { background: #cecdc3; color: #100f0f; }\n",
+        "urlPrefixes": [
+          "http://localhost:8080"
+        ]
+      }
+    ]
+  }
+]

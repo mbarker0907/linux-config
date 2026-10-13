@@ -1,0 +1,16 @@
+/* Kiwix theme: Catppuccin-Frappe (generated from kitty's Catppuccin-Frappe theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #303446;
+  --tn-bg-alt: #3c4054;
+  --tn-fg: #c6d0f5;
+  --tn-muted: #99a1c0;
+  --tn-border: #565b72;
+  --tn-blue: #8caaee;
+  --tn-purple: #f4b8e4;
+  --tn-cyan: #e5c890;
+  --tn-green: #a6d189;
+}
+
+::selection { background: #f2d5cf; color: #303446; }

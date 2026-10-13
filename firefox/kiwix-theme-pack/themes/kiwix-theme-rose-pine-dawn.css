@@ -1,0 +1,23 @@
+/* Kiwix theme: rose-pine-dawn (generated from kitty's rose-pine-dawn theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #faf4ed;
+  --tn-bg-alt: #ede7e3;
+  --tn-fg: #534e73;
+  --tn-muted: #716d81;
+  --tn-border: #d0cbce;
+  --tn-blue: #45767f;
+  --tn-purple: #575279;
+  --tn-cyan: #965b58;
+  --tn-green: #286983;
+}
+
+/* Light theme: keep maths formulas dark (undo the base's inversion). */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection { background: #dfdad9; color: #575279; }

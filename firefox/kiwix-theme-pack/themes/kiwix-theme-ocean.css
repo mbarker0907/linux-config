@@ -1,0 +1,16 @@
+/* Kiwix theme: Ocean (generated from kitty's Ocean theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #214fbc;
+  --tn-bg-alt: #335dc1;
+  --tn-fg: #ffffff;
+  --tn-muted: #bfcdec;
+  --tn-border: #587bcd;
+  --tn-blue: #00e5e5;
+  --tn-purple: #ffffff;
+  --tn-cyan: #e5e500;
+  --tn-green: #66e866;
+}
+
+::selection { background: #216dff; color: #214fbc; }

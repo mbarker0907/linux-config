@@ -1,0 +1,16 @@
+/* Kiwix theme: Tomorrow Night Blue (generated from kitty's Tomorrow Night Blue theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #002450;
+  --tn-bg-alt: #14355e;
+  --tn-fg: #fffefe;
+  --tn-muted: #b2bdca;
+  --tn-border: #405a7c;
+  --tn-blue: #badaff;
+  --tn-purple: #ebbaff;
+  --tn-cyan: #ffedac;
+  --tn-green: #d0f0a8;
+}
+
+::selection { background: #003e8e; color: #002450; }

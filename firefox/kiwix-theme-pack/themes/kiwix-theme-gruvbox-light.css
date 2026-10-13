@@ -1,0 +1,23 @@
+/* Kiwix theme: gruvbox-light (generated from kitty's gruvbox-light theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #fbf1c7;
+  --tn-bg-alt: #ece2bb;
+  --tn-fg: #3c3836;
+  --tn-muted: #6f6a5d;
+  --tn-border: #cbc3a3;
+  --tn-blue: #076678;
+  --tn-purple: #8f3f71;
+  --tn-cyan: #3f7554;
+  --tn-green: #736e0d;
+}
+
+/* Light theme: keep maths formulas dark (undo the base's inversion). */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection { background: #d65d0e; color: #3c3836; }

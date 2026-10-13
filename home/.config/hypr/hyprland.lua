@@ -21,13 +21,13 @@ hl.monitor({
     transform = 1,
 })
 
--- Laptop panel: off
 hl.monitor({
     output   = "eDP-1",
     mode     = "preferred",
-    position = "3000x0",
+    --position = "3000x0",
+    position = "1920x-400",
     scale    = "auto",
-    disabled = true,
+--disabled = true,
 })
 
 -- TV: 1080p at 60 Hz (smooth for games; 4K here only runs at 30 Hz)
@@ -285,8 +285,10 @@ hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd('chromium --app="https://trai
 -- Offline Wikipedia on the portrait monitor (workspace 7)
 hl.bind(mainMod .. " + SHIFT + K", function()
     hl.dispatch(hl.dsp.focus({ workspace = 7 }))
-    hl.dispatch(hl.dsp.exec_cmd("firefox -P kiwix --no-remote --kiosk http://localhost:8080"))
+    hl.dispatch(hl.dsp.exec_cmd("firefox -P kiwix --no-remote http://localhost:8080"))
 end)
+-- Offline Wikipedia on whatever workspace has focus (laptop panel, cafe)
+hl.bind(mainMod .. " + CTRL + SHIFT + K", hl.dsp.exec_cmd("firefox -P kiwix --no-remote http://localhost:8080"))
 -- System tools: Bluetooth and audio mixer
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("/usr/bin/blueman-manager"))
 hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd("/usr/bin/pavucontrol"))

@@ -1,0 +1,16 @@
+/* Kiwix theme: Grass (generated from kitty's Grass theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #12773d;
+  --tn-bg-alt: #25824d;
+  --tn-fg: #ffffff;
+  --tn-muted: #dbeae2;
+  --tn-border: #4d996e;
+  --tn-blue: #54ffff;
+  --tn-purple: #fff0a4;
+  --tn-cyan: #54ffff;
+  --tn-green: #ccf1cc;
+}
+
+::selection { background: #b64825; color: #12773d; }

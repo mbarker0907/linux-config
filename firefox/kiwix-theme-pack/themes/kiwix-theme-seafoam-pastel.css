@@ -1,0 +1,16 @@
+/* Kiwix theme: Seafoam Pastel (generated from kitty's Seafoam Pastel theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #243335;
+  --tn-bg-alt: #324142;
+  --tn-fg: #d3e6d3;
+  --tn-muted: #9eb0a4;
+  --tn-border: #50605c;
+  --tn-blue: #79c3cf;
+  --tn-purple: #d6b2a0;
+  --tn-cyan: #fae69c;
+  --tn-green: #98d9aa;
+}
+
+::selection { background: #ffffff; color: #243335; }

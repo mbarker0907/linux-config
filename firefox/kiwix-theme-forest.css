@@ -1,0 +1,15 @@
+/* Kiwix theme: Forest
+   Mid-dark green with warm yellow links. Lighter than black, so less bleed.
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg:     #1d3b2a;  /* forest green */
+  --tn-bg-alt: #264d37;  /* tables, code */
+  --tn-fg:     #e6efd8;  /* soft off-white text */
+  --tn-muted:  #a8bfa0;  /* captions */
+  --tn-border: #3d6b4f;
+  --tn-blue:   #ffd866;  /* links: warm yellow */
+  --tn-purple: #f0b45a;  /* visited links, h1: amber */
+  --tn-cyan:   #b8e986;  /* h3+: light green */
+  --tn-green:  #c3f584;  /* code */
+}

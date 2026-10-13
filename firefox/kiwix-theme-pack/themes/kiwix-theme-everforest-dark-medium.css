@@ -1,0 +1,16 @@
+/* Kiwix theme: everforest dark medium (generated from kitty's everforest dark medium theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #2d353b;
+  --tn-bg-alt: #3a4144;
+  --tn-fg: #d3c6aa;
+  --tn-muted: #a6a08f;
+  --tn-border: #565957;
+  --tn-blue: #7fbbb3;
+  --tn-purple: #d699b6;
+  --tn-cyan: #dbbc7f;
+  --tn-green: #a7c080;
+}
+
+::selection { background: #505a60; color: #9da9a0; }

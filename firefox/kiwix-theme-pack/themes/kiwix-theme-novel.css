@@ -1,0 +1,23 @@
+/* Kiwix theme: Novel (generated from kitty's Novel theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #dfdbc3;
+  --tn-bg-alt: #d2ccb6;
+  --tn-fg: #3b2322;
+  --tn-muted: #6c5a52;
+  --tn-border: #b6ad9b;
+  --tn-blue: #0000cc;
+  --tn-purple: #3b2322;
+  --tn-cyan: #006598;
+  --tn-green: #007000;
+}
+
+/* Light theme: keep maths formulas dark (undo the base's inversion). */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection { background: #a4a390; color: #dfdbc3; }

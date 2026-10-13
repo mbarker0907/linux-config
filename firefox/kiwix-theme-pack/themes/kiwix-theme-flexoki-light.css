@@ -1,0 +1,23 @@
+/* Kiwix theme: flexoki light (generated from kitty's flexoki light theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #fffcf0;
+  --tn-bg-alt: #ece9de;
+  --tn-fg: #100f0f;
+  --tn-muted: #585652;
+  --tn-border: #c3c1b8;
+  --tn-blue: #205ea6;
+  --tn-purple: #a02f6f;
+  --tn-cyan: #227c75;
+  --tn-green: #617a0a;
+}
+
+/* Light theme: keep maths formulas dark (undo the base's inversion). */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection { background: #cecdc3; color: #100f0f; }

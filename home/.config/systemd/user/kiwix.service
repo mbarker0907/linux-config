@@ -2,7 +2,7 @@
 Description=Kiwix offline library (local only)
 
 [Service]
-ExecStart=/usr/bin/kiwix-serve --address=127.0.0.1 --port=8080 /data/kiwix/wikipedia_en_all_maxi_2026-08.zim
+   ExecStart=/usr/bin/kiwix-serve --library --monitorLibrary --address=127.0.0.1 --port=8080 /data/kiwix/library.xml
 Restart=on-failure
 RestartSec=5
 

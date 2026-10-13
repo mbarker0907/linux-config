@@ -1,0 +1,29 @@
+/* Kiwix theme: Sepia (light)
+   Warm paper colours. A light background means the panel is not trying to
+   block the backlight, so bleed can't show at all. Easy for long reading.
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg:     #f4ecd8;  /* paper */
+  --tn-bg-alt: #e9dfc4;  /* tables, code */
+  --tn-fg:     #5b4636;  /* dark brown text */
+  --tn-muted:  #8a7560;  /* captions */
+  --tn-border: #c9b994;
+  --tn-blue:   #1f5fa8;  /* links */
+  --tn-purple: #7a3e9d;  /* visited links, h1 */
+  --tn-cyan:   #8b4513;  /* h3+: saddle brown */
+  --tn-green:  #3b6b2a;  /* code */
+}
+
+/* The base style flips maths formulas to light for dark themes.
+   On a light background they should stay dark, so undo that here. */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection {
+  background: #1f5fa8;
+  color: #f4ecd8;
+}

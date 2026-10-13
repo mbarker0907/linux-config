@@ -1,0 +1,23 @@
+/* Kiwix theme: Solarized Light (generated from kitty's Solarized Light theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #fdf6e3;
+  --tn-bg-alt: #eee9d8;
+  --tn-fg: #47565c;
+  --tn-muted: #6b7270;
+  --tn-border: #d0cec1;
+  --tn-blue: #2076b2;
+  --tn-purple: #c8337b;
+  --tn-cyan: #5b6f76;
+  --tn-green: #586e75;
+}
+
+/* Light theme: keep maths formulas dark (undo the base's inversion). */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection { background: #eee8d5; color: #586e75; }

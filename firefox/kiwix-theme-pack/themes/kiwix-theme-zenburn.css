@@ -1,0 +1,16 @@
+/* Kiwix theme: Zenburn (generated from kitty's Zenburn theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #3f3f3f;
+  --tn-bg-alt: #4c4c4a;
+  --tn-fg: #dcdccc;
+  --tn-muted: #adada2;
+  --tn-border: #666662;
+  --tn-blue: #94bff3;
+  --tn-purple: #ec93d3;
+  --tn-cyan: #dfcf9f;
+  --tn-green: #c3bf9f;
+}
+
+::selection { background: #21322f; color: #3f3f3f; }

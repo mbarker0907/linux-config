@@ -1,0 +1,16 @@
+/* Kiwix theme: Cobalt2 (generated from kitty's Cobalt2 theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #193549;
+  --tn-bg-alt: #2b4558;
+  --tn-fg: #ffffff;
+  --tn-muted: #bac2c8;
+  --tn-border: #526876;
+  --tn-blue: #00aaff;
+  --tn-purple: #ee80e1;
+  --tn-cyan: #ff9a00;
+  --tn-green: #88ff88;
+}
+
+::selection { background: #185294; color: #ffffff; }

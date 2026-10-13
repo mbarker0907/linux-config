@@ -1,0 +1,16 @@
+/* Kiwix theme: Nord (generated from kitty's Nord theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #2e3440;
+  --tn-bg-alt: #3c424e;
+  --tn-fg: #d8dee9;
+  --tn-muted: #a5abb6;
+  --tn-border: #585e6a;
+  --tn-blue: #81a1c1;
+  --tn-purple: #d8dee9;
+  --tn-cyan: #ebcb8b;
+  --tn-green: #a3be8c;
+}
+
+::selection { background: #434c5e; color: #d8dee9; }

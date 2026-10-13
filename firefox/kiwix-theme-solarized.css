@@ -1,0 +1,16 @@
+/* Kiwix theme: Solarized Dark
+   Ethan Schoonover's palette, designed for long reading. Dark teal background:
+   test it on the laptop panel, it may still show some bleed.
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg:     #002b36;  /* base03 */
+  --tn-bg-alt: #073642;  /* base02 */
+  --tn-fg:     #93a1a1;  /* base1 */
+  --tn-muted:  #657b83;  /* base00 */
+  --tn-border: #586e75;  /* base01 */
+  --tn-blue:   #268bd2;  /* links: blue */
+  --tn-purple: #6c71c4;  /* visited links, h1: violet */
+  --tn-cyan:   #2aa198;  /* h3+: cyan */
+  --tn-green:  #859900;  /* code: green */
+}

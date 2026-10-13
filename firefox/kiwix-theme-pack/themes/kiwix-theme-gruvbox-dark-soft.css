@@ -1,0 +1,16 @@
+/* Kiwix theme: gruvbox-dark-soft (generated from kitty's gruvbox-dark-soft theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #32302f;
+  --tn-bg-alt: #413e39;
+  --tn-fg: #ebdbb2;
+  --tn-muted: #b3a88b;
+  --tn-border: #605b50;
+  --tn-blue: #83a598;
+  --tn-purple: #d3869b;
+  --tn-cyan: #fabd2f;
+  --tn-green: #b8bb26;
+}
+
+::selection { background: #d65d0e; color: #ebdbb2; }

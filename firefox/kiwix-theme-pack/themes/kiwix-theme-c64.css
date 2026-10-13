@@ -1,0 +1,16 @@
+/* Kiwix theme: C64 (generated from kitty's C64 theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #40318d;
+  --tn-bg-alt: #4f4195;
+  --tn-fg: #f7f7f7;
+  --tn-muted: #c0bcd7;
+  --tn-border: #6e62a8;
+  --tn-blue: #6fbac0;
+  --tn-purple: #aea5dc;
+  --tn-cyan: #bfce72;
+  --tn-green: #88bc80;
+}
+
+::selection { background: #7869c4; color: #40318d; }

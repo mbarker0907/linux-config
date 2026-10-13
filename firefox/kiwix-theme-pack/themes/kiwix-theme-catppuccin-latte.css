@@ -1,0 +1,23 @@
+/* Kiwix theme: Catppuccin-Latte (generated from kitty's Catppuccin-Latte theme)
+   Needs the "Kiwix Base" style switched on too.
+   Stylus: Applies to -> URLs starting with -> http://localhost:8080 */
+html:root {
+  --tn-bg: #eff1f5;
+  --tn-bg-alt: #e2e4ea;
+  --tn-fg: #4c4f69;
+  --tn-muted: #6a6d7d;
+  --tn-border: #c6c8d2;
+  --tn-blue: #1c61e9;
+  --tn-purple: #4c4f69;
+  --tn-cyan: #12757a;
+  --tn-green: #307820;
+}
+
+/* Light theme: keep maths formulas dark (undo the base's inversion). */
+html:root body img.mwe-math-fallback-image-inline,
+html:root body img.mwe-math-fallback-image-display,
+html:root body .mwe-math-element img {
+  filter: none !important;
+}
+
+::selection { background: #dc8a78; color: #eff1f5; }
