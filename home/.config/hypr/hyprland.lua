@@ -296,6 +296,8 @@ hl.bind(mainMod .. " + SHIFT + K", function()
 end)
 -- Offline Wikipedia on whatever workspace has focus (laptop panel, cafe)
 hl.bind(mainMod .. " + CTRL + SHIFT + K", hl.dsp.exec_cmd("firefox -P kiwix --no-remote http://localhost:8080"))
+-- Komga comic library (opens in the default Firefox, the laptop-panel browser)
+hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("firefox http://localhost:25600"))
 -- System tools: Bluetooth and audio mixer
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("/usr/bin/blueman-manager"))
 hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd("/usr/bin/pavucontrol"))

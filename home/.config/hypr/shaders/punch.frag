@@ -11,11 +11,11 @@ uniform sampler2D tex;                    // the finished screen image
 // ===================== KNOBS =====================
 // Neutral values (no change): points 0.0 / 1.0, everything else 1.0
 
-const float BLACK_POINT = 0.14;  // raise (0.0-0.3) to turn dark greys into black
-const float WHITE_POINT = 1.00;  // lower (0.7-1.0) to turn light greys into white
-const float GAMMA       = 1.00;  // above 1 darkens midtones, below 1 brightens them
+const float BLACK_POINT = 0.32;  // raise (0.0-0.3) to turn dark greys into black
+const float WHITE_POINT = 1.12;  // lower (0.7-1.0) to turn light greys into white
+const float GAMMA       = 1.70;  // above 1 darkens midtones, below 1 brightens them
 const float CONTRAST    = 1.00;  // brightness contrast only, so colours keep their hue
-const float SATURATION  = 1.50;  // colour strength (1.0 = original colours)
+const float SATURATION  = 1.00;  // colour strength (1.0 = original colours)
 
 // White balance: to remove a yellow cast, raise blue (or lower red + green)
 const float RED_GAIN    = 1.00;

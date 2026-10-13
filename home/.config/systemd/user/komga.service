@@ -1,0 +1,10 @@
+[Unit]
+Description=Komga comic library (local only, see ~/.komga/application.yml)
+
+[Service]
+ExecStart=/usr/bin/java -jar %h/.local/share/komga/komga.jar
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
