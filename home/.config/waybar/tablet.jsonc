@@ -7,14 +7,19 @@
     "position": "right",        // right edge, where the thumb rests
     "exclusive": false,         // float over windows, don't reserve space
     "width": 44,
-    "height": 44,
+    "height": 92,
     "margin-right": 4,
 
-    "modules-center": ["custom/keyboard"],
+    "modules-center": ["custom/keyboard", "custom/shader"],
 
     "custom/keyboard": {
         "format": "⌨",
         "tooltip": false,
         "on-click": "pkill -RTMIN wvkbd-mobintl"
-    }
+    },
+    "custom/shader": {
+    "format": "◐",
+    "tooltip": false,
+    "on-click": "/home/mike/.config/hypr/shaders/panel-shader.sh toggle"
+   }
 }

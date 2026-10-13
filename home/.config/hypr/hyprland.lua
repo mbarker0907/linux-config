@@ -211,9 +211,13 @@ hl.config({
         touchpad = {
             natural_scroll = false,
         },
+
+        -- Touchscreen always belongs to the laptop panel (not the external monitors)
+        touchdevice = {
+            output = "eDP-1",
+        },
     },
 })
-
 -- Three-finger horizontal swipe switches workspaces
 hl.gesture({
     fingers   = 3,
@@ -295,7 +299,9 @@ hl.bind(mainMod .. " + CTRL + SHIFT + K", hl.dsp.exec_cmd("firefox -P kiwix --no
 -- System tools: Bluetooth and audio mixer
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("/usr/bin/blueman-manager"))
 hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd("/usr/bin/pavucontrol"))
-
+-- Laptop panel: comic shader on/off, and the live tuner in a floating window
+hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("/home/mike/.config/hypr/shaders/panel-shader.sh toggle"))
+hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd("kitty --class panel-tune -e /home/mike/.config/hypr/shaders/panel-tune.sh"))
 -- Projects ------------------------------------------------------------------
 -- Warren: go underground (the burrow gets its own workspace, 5, on the main monitor)
 hl.bind(mainMod .. " + SHIFT + U", function()
@@ -367,6 +373,12 @@ hl.window_rule({
     float  = true,
     size   = {"monitor_w * 0.6", "monitor_h * 0.8"},
     center = true,
+})
+hl.window_rule({
+    name  = "panel-tune",
+    match = { class = "^panel-tune$" },
+    float = true,
+    size  = {500, 300},
 })
 
 -- Warren: the burrow, a floating terminal framed in earth
