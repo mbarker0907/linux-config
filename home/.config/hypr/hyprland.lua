@@ -24,10 +24,10 @@ hl.monitor({
 hl.monitor({
     output   = "eDP-1",
     mode     = "preferred",
-    --position = "3000x0",
+    position = "3000x0",
     position = "1920x-400",
     scale    = "auto",
---disabled = true,
+--    disabled = true,
 })
 
 -- TV: 1080p at 60 Hz (smooth for games; 4K here only runs at 30 Hz)

@@ -16,7 +16,17 @@ is_on() {
 case "${1:-toggle}" in
     on)     set_shader "$SHADER" ;;
     off)    set_shader "" ;;
-    reload) set_shader ""; set_shader "$SHADER" ;;
+    reload)
+        # Copy to whichever live file is NOT in use, so the path always changes
+        # (Hyprland only recompiles when the shader path changes).
+        if hyprctl getoption decoration:screen_shader | grep -q "reload-A"; then
+            slot=B
+        else
+            slot=A
+        fi
+        live="${XDG_RUNTIME_DIR:-/tmp}/reload-$slot-punch.frag"
+        cp "$SHADER" "$live"
+        set_shader "$live" ;;
     toggle) if is_on; then set_shader ""; else set_shader "$SHADER"; fi ;;
     *)      echo "usage: $(basename "$0") [toggle|on|off|reload]" >&2; exit 1 ;;
 esac
