@@ -7,7 +7,7 @@
 -- Main monitor (ASRock), landscape
 hl.monitor({
     output   = "HDMI-A-1",
-    mode     = "1920x1080@180.00Hz",
+    mode     = "1920x1080@120.00Hz",
     position = "0x0",
     scale    = "auto",
 })
@@ -21,22 +21,16 @@ hl.monitor({
     transform = 1,
 })
 
+-- Laptop panel: off while the portrait monitor is on the desk.
+-- To read comics on the panel: comment out "disabled" (and move the Dell off).
 hl.monitor({
     output   = "eDP-1",
     mode     = "preferred",
-    position = "3000x0",
-    position = "1920x-400",
+    position = "1920x-400",   -- same spot as the Dell: only ever enable one of them
     scale    = "auto",
---    disabled = true,
+    disabled = true,
 })
 
--- TV: 1080p at 60 Hz (smooth for games; 4K here only runs at 30 Hz)
-hl.monitor({
-    output   = "DP-1",
-    mode     = "1920x1080@60.00Hz",
-    position = "3000x0",
-    scale    = "auto",
-})
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -98,6 +92,7 @@ hl.config({
         allow_tearing    = false,
 
         layout = "dwindle",
+
     },
 
     decoration = {
@@ -184,6 +179,7 @@ hl.config({
     misc = {
         force_default_wallpaper = -1,    -- 0 or 1 disables the anime mascot wallpapers
         disable_hyprland_logo   = false,
+	vrr = 2,   -- 0 = off, 1 = always, 2 = only for fullscreen windows (games)
 
         -- Game center: a new game (RetroArch) takes over full screen from ES-DE,
         -- and slow starters (shader compiling) get more time before "not responding"
@@ -280,6 +276,8 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 -- Cheat sheet popup (Super + /): / searches, q closes
 hl.bind(mainMod .. " + slash", hl.dsp.exec_cmd("kitty --class cheatsheet -e less -i /home/mike/linux-config/cheatsheet.md"))
 
+-- Screen recording on/off (asks for a name; saves to ~/Videos)
+hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("/home/mike/.local/bin/screenrec"))
 -- Apps ----------------------------------------------------------------------
 -- Claude on the portrait monitor (workspace 6)
 hl.bind(mainMod .. " + SHIFT + A", function()
@@ -426,6 +424,7 @@ hl.window_rule({
     name       = "steam-games-fullscreen",
     match      = { class = "^steam_app_.*" },
     fullscreen = true,
+    workspace = "10"
 })
 
 -- Steam's own windows (main window, "Launching..." popup) go in the scratchpad
@@ -447,4 +446,4 @@ for i = 6, 9 do
 end
 
 -- TV: workspace 10 (Super+0), home of the game center
-hl.workspace_rule({ workspace = "10", monitor = "DP-1", default = true })
+hl.workspace_rule({ workspace = "10", monitor = "HDMI-A-1" })
