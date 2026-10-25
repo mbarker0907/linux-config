@@ -251,6 +251,7 @@ hl.bind(mainMod .. " + ALT + J", hl.dsp.window.resize({ x = 0, y = 40, relative 
 -- Windows: state ------------------------------------------------------------
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
+hl.bind(mainMod .. " + E", hl.dsp.layout("togglesplit"))
 
 -- Windows: mouse (Super + left drag moves, Super + right drag resizes) -------
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
