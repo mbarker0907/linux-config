@@ -1,4 +1,9 @@
+-- Hyprland config (Lua), Hyprland 0.56.2 on the Dell (dell-arch)
+-- Look: rotating cyan -> purple -> orange border + glow, dimmed inactive windows,
+-- frosted glass behind transparent windows (kitty: background_opacity in kitty.conf).
+-- Undo any change: cd ~/.config/hypr && git restore hyprland.lua
 
+------------------
 ---- MONITORS ----
 ------------------
 
@@ -81,11 +86,11 @@ hl.config({
         gaps_in  = 8,
         gaps_out = 24,
 
-        border_size = 3,
+        border_size = 2,
 
         col = {
-            -- cyan -> purple -> orange (keyboard colours); the angle rotates (see borderangle below)
-            active_border   = { colors = {"rgba(33ccffee)", "rgba(c678ddee)", "rgba(ff9e64ee)"}, angle = 45 },
+            -- blue -> teal -> green (Tokyo Night); the angle rotates (see borderangle below)
+            active_border   = { colors = {"rgba(7aa2f7ee)", "rgba(7dcfffee)", "rgba(9ece6aee)"}, angle = 45 },
             inactive_border = "rgba(59595955)",
         },
 
@@ -115,7 +120,8 @@ hl.config({
             color_inactive = 0x66000000,
         },
 
-        -- Frosted glass behind transparent windows (kitty, see the window rule)
+        -- Frosted glass behind transparent windows (kitty: background_opacity in kitty.conf).
+        -- Less frosted / more see-through: size = 4, passes = 2
         blur = {
             enabled  = true,
             size     = 6,
@@ -124,12 +130,12 @@ hl.config({
             popups   = true,
         },
 
-	        -- Soft inner glow on the active window, in the same colours as the border
+        -- Soft inner glow on the active window, in the same colours as the border
         glow = {
             enabled        = true,
-            range          = 12,
-            render_power   = 3,
-            color          = { colors = {"rgba(33ccff88)", "rgba(c678dd88)", "rgba(ff9e6488)"}, angle = 45 },
+            range          = 30,
+            render_power   = 2,
+	    color = { colors = {"rgba(7aa2f7ff)", "rgba(7dcfffff)", "rgba(73dacaff)", "rgba(9ece6aff)"}, angle = 45 },
             color_inactive = "rgba(00000000)",   -- fully transparent = no glow on inactive windows
         },
     },
@@ -150,16 +156,17 @@ hl.curve("easeInOutCubic", { type = "bezier", points = { {0.65, 0.05}, {0.36, 1}
 hl.curve("linear",         { type = "bezier", points = { {0, 0},       {1, 1}       } })
 hl.curve("almostLinear",   { type = "bezier", points = { {0.5, 0.5},   {0.75, 1}    } })
 hl.curve("quick",          { type = "bezier", points = { {0.15, 0},    {0.1, 1}     } })
-hl.curve("easy",           { type = "spring", mass = 1, stiffness = 238.1191, dampening = 24.21279333 })
+hl.curve("easy",         { type = "spring", mass = 1, stiffness = 238.1191, dampening = 24.21279333 })
 
 hl.animation({ leaf = "global",        enabled = true,  speed = 10,   bezier = "default" })
 hl.animation({ leaf = "border",        enabled = true,  speed = 5.39, bezier = "easeOutQuint" })
--- Rotating border gradient: one full turn every 6 seconds
-hl.animation({ leaf = "glowangle",     enabled = true,  speed = 60,   bezier = "linear",       style = "loop" })
+-- Rotating border and glow gradients: one full turn every 6 seconds (speed is in 100 ms units).
+-- "loop" redraws every frame (a little extra GPU); to stop the rotation, delete style = "loop".
 hl.animation({ leaf = "borderangle",   enabled = true,  speed = 60,   bezier = "linear",       style = "loop" })
+hl.animation({ leaf = "glowangle",     enabled = true,  speed = 60,   bezier = "linear",       style = "loop" })
 hl.animation({ leaf = "windows",       enabled = true,  speed = 4.79, spring = "easy" })
-hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 4.1,  spring = "easy",         style = "popin 60%" })
-hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 1.49, bezier = "linear",       style = "popin 60%" })
+hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 5,  bezier = "easeOutQuint", style = "popin 85%" })
+hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 2.5, bezier = "easeOutQuint", style = "popin 85%" })
 hl.animation({ leaf = "windowsMove",   enabled = true,  speed = 4.79, spring = "easy" })
 hl.animation({ leaf = "fadeIn",        enabled = true,  speed = 1.73, bezier = "almostLinear" })
 hl.animation({ leaf = "fadeOut",       enabled = true,  speed = 1.46, bezier = "almostLinear" })
@@ -200,7 +207,7 @@ hl.config({
     misc = {
         force_default_wallpaper = -1,    -- 0 or 1 disables the anime mascot wallpapers
         disable_hyprland_logo   = false,
-	vrr = 2,   -- 0 = off, 1 = always, 2 = only for fullscreen windows (games)
+        vrr = 2,   -- 0 = off, 1 = always, 2 = only for fullscreen windows (games)
 
         -- Game center: a new game (RetroArch) takes over full screen from ES-DE,
         -- and slow starters (shader compiling) get more time before "not responding"
@@ -272,7 +279,9 @@ hl.bind(mainMod .. " + ALT + J", hl.dsp.window.resize({ x = 0, y = 40, relative 
 -- Windows: state ------------------------------------------------------------
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
-hl.bind(mainMod .. " + E", hl.dsp.layout("togglesplit"))
+-- Dwindle layout (see ~/docs/hyprland-wiki/content/configuring/layouts/dwindle-layout.md)
+hl.bind(mainMod .. " + E",         hl.dsp.layout("togglesplit"))   -- side by side <-> stacked
+hl.bind(mainMod .. " + SHIFT + E", hl.dsp.layout("swapsplit"))     -- swap the two halves
 
 -- Windows: mouse (Super + left drag moves, Super + right drag resizes) -------
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
@@ -280,7 +289,8 @@ hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 -- Workspaces ----------------------------------------------------------------
 -- Super + 1-0 goes to a workspace, Super+Shift + 1-0 sends the window there.
--- 1-5 are on the main monitor, 6-9 on the portrait monitor, 10 (0) on the TV.
+-- 1-5 are on the main monitor, 6-9 on the portrait monitor, 10 (0) is the game center
+-- (on the main monitor for now; see the workspace rules at the bottom).
 for i = 1, 10 do
     local key = i % 10 -- 10 maps to key 0
     hl.bind(mainMod .. " + " .. key,         hl.dsp.focus({ workspace = i }))
@@ -467,7 +477,8 @@ for i = 6, 9 do
     hl.workspace_rule({ workspace = tostring(i), monitor = "DP-2", default = (i == 6) })
 end
 
--- TV: workspace 10 (Super+0), home of the game center
+-- Workspace 10 (Super+0), home of the game center: on the main monitor (HDMI-A-1).
+-- When the TV is connected again, put its output name here (check with: hyprctl monitors).
 hl.workspace_rule({ workspace = "10", monitor = "HDMI-A-1" })
 
 -- Azahar (3DS): the bottom screen ("Secondary Window") opens on the portrait monitor
