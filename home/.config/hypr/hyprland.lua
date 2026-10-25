@@ -447,3 +447,10 @@ end
 
 -- TV: workspace 10 (Super+0), home of the game center
 hl.workspace_rule({ workspace = "10", monitor = "HDMI-A-1" })
+
+-- Azahar (3DS): the bottom screen ("Secondary Window") opens on the portrait monitor
+hl.window_rule({
+    name    = "azahar-bottom-screen",
+    match   = { class = "^org.azahar_emu.Azahar$", title = ".*Secondary Window.*" },
+    monitor = "DP-2 silent",
+})
