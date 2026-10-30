@@ -86,11 +86,11 @@ hl.config({
         gaps_in  = 8,
         gaps_out = 24,
 
-        border_size = 2,
+        border_size = 3,
 
         col = {
-            -- blue -> teal -> green (Tokyo Night); the angle rotates (see borderangle below)
-            active_border   = { colors = {"rgba(7aa2f7ee)", "rgba(7dcfffee)", "rgba(9ece6aee)"}, angle = 45 },
+            -- cyan -> purple -> orange (keyboard colours); the angle rotates (see borderangle below)
+            active_border   = { colors = {"rgba(33ccffee)", "rgba(c678ddee)", "rgba(ff9e64ee)"}, angle = 45 },
             inactive_border = "rgba(59595955)",
         },
 
@@ -133,9 +133,9 @@ hl.config({
         -- Soft inner glow on the active window, in the same colours as the border
         glow = {
             enabled        = true,
-            range          = 30,
-            render_power   = 2,
-	    color = { colors = {"rgba(7aa2f7ff)", "rgba(7dcfffff)", "rgba(73dacaff)", "rgba(9ece6aff)"}, angle = 45 },
+            range          = 12,
+            render_power   = 3,
+            color          = { colors = {"rgba(33ccff88)", "rgba(c678dd88)", "rgba(ff9e6488)"}, angle = 45 },
             color_inactive = "rgba(00000000)",   -- fully transparent = no glow on inactive windows
         },
     },
@@ -156,7 +156,7 @@ hl.curve("easeInOutCubic", { type = "bezier", points = { {0.65, 0.05}, {0.36, 1}
 hl.curve("linear",         { type = "bezier", points = { {0, 0},       {1, 1}       } })
 hl.curve("almostLinear",   { type = "bezier", points = { {0.5, 0.5},   {0.75, 1}    } })
 hl.curve("quick",          { type = "bezier", points = { {0.15, 0},    {0.1, 1}     } })
-hl.curve("easy",         { type = "spring", mass = 1, stiffness = 238.1191, dampening = 24.21279333 })
+hl.curve("easy",           { type = "spring", mass = 1, stiffness = 238.1191, dampening = 24.21279333 })
 
 hl.animation({ leaf = "global",        enabled = true,  speed = 10,   bezier = "default" })
 hl.animation({ leaf = "border",        enabled = true,  speed = 5.39, bezier = "easeOutQuint" })
@@ -165,8 +165,8 @@ hl.animation({ leaf = "border",        enabled = true,  speed = 5.39, bezier = "
 hl.animation({ leaf = "borderangle",   enabled = true,  speed = 60,   bezier = "linear",       style = "loop" })
 hl.animation({ leaf = "glowangle",     enabled = true,  speed = 60,   bezier = "linear",       style = "loop" })
 hl.animation({ leaf = "windows",       enabled = true,  speed = 4.79, spring = "easy" })
-hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 5,  bezier = "easeOutQuint", style = "popin 85%" })
-hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 2.5, bezier = "easeOutQuint", style = "popin 85%" })
+hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 4.1,  spring = "easy",         style = "popin 60%" })
+hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 1.49, bezier = "linear",       style = "popin 60%" })
 hl.animation({ leaf = "windowsMove",   enabled = true,  speed = 4.79, spring = "easy" })
 hl.animation({ leaf = "fadeIn",        enabled = true,  speed = 1.73, bezier = "almostLinear" })
 hl.animation({ leaf = "fadeOut",       enabled = true,  speed = 1.46, bezier = "almostLinear" })
