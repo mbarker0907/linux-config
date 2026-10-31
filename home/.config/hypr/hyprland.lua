@@ -1,8 +1,8 @@
 -- ============================================================================
 --  Hyprland config (Lua) - Hyprland 0.56.2 on the Dell (dell-arch)
---  Theme: Catppuccin Mocha (matches Starship's catppuccin-powerline + kitty)
+--  Theme: Everforest dark (matches Starship, kitty and Neovim)
 --
---  Look: rotating mauve -> blue -> teal border + glow, dimmed inactive windows,
+--  Look: rotating green -> aqua -> blue border + glow, dimmed inactive windows,
 --        frosted glass behind transparent windows (kitty: background_opacity).
 --
 --  Undo any change:  cd ~/.config/hypr && git restore hyprland.lua
@@ -14,18 +14,17 @@
 ---- PALETTE ----
 -----------------
 
--- Catppuccin Mocha colours (hex without '#'). Change the theme here, in one place.
--- Full palette: https://catppuccin.com/palette
-local mocha = {
-    mauve    = "cba6f7",
-    blue     = "89b4fa",
-    sapphire = "74c7ec",
-    teal     = "94e2d5",
-    peach    = "fab387",
-    surface1 = "45475a",
+-- Everforest (dark, medium) colours (hex without '#'). Change the theme here, in one place.
+-- Palette: https://github.com/sainnhe/everforest
+local forest = {
+    green  = "a7c080",
+    aqua   = "83c092",
+    blue   = "7fbbb3",
+    yellow = "dbbc7f",
+    bg3    = "475258",   -- muted grey-green, for inactive borders
 }
 
--- rgba("cba6f7", "ee") -> "rgba(cba6f7ee)". The last two digits are opacity (ff = solid, 00 = invisible).
+-- rgba("a7c080", "ee") -> "rgba(a7c080ee)". The last two digits are opacity (ff = solid, 00 = invisible).
 local function rgba(hex, alpha)
     return "rgba(" .. hex .. alpha .. ")"
 end
@@ -115,9 +114,9 @@ hl.config({
         border_size = 2,
 
         col = {
-            -- mauve -> blue -> teal; the angle rotates (see borderangle under ANIMATIONS)
-            active_border   = { colors = { rgba(mocha.mauve, "ee"), rgba(mocha.blue, "ee"), rgba(mocha.teal, "ee") }, angle = 45 },
-            inactive_border = rgba(mocha.surface1, "aa"),
+            -- green -> aqua -> blue (forest); the angle rotates (see borderangle under ANIMATIONS)
+            active_border   = { colors = { rgba(forest.green, "ee"), rgba(forest.aqua, "ee"), rgba(forest.blue, "ee") }, angle = 45 },
+            inactive_border = rgba(forest.bg3, "aa"),
         },
 
         resize_on_border = false,
@@ -138,13 +137,13 @@ hl.config({
         dim_strength = 0.15,
         dim_special  = 0.4,    -- dim the screen behind the scratchpad
 
-        -- Shadows in Catppuccin "crust" (11111b) instead of pure black: softer
+        -- Shadows in Everforest's darkest background (232a2e) instead of pure black: softer
         shadow = {
             enabled        = true,
             range          = 20,
             render_power   = 3,
-            color          = 0xcc11111b,
-            color_inactive = 0x6611111b,
+            color          = 0xcc232a2e,
+            color_inactive = 0x66232a2e,
         },
 
         -- Frosted glass behind transparent windows (kitty: background_opacity in kitty.conf).
@@ -162,7 +161,7 @@ hl.config({
             enabled        = true,
             range          = 10,
             render_power   = 5,
-            color          = { colors = { rgba(mocha.mauve, "ff"), rgba(mocha.blue, "ff"), rgba(mocha.sapphire, "ff"), rgba(mocha.teal, "ff") }, angle = 45 },
+            color          = { colors = { rgba(forest.green, "ff"), rgba(forest.aqua, "ff"), rgba(forest.blue, "ff") }, angle = 45 },
             color_inactive = "rgba(00000000)",   -- fully transparent = no glow on inactive windows
         },
     },

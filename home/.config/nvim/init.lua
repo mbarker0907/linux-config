@@ -424,11 +424,10 @@ do
   --
   -- If you want to see what colorschemes are already installed, you can use `:Telescope colorscheme`.
 
-    vim.pack.add { { src = gh 'catppuccin/nvim', name = 'catppuccin' } }
-  require('catppuccin').setup {
-    flavour = 'mocha', -- latte, frappe, macchiato, mocha
-  }
-  vim.cmd.colorscheme 'catppuccin-mocha'
+    vim.pack.add { gh 'sainnhe/everforest' }
+  vim.g.everforest_background = 'medium' -- hard, medium, soft (matches kitty)
+  vim.cmd.colorscheme 'everforest'
+
   -- Highlight todo, notes, etc in comments
   vim.pack.add { gh 'folke/todo-comments.nvim' }
   require('todo-comments').setup { signs = false }
