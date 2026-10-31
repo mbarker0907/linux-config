@@ -20,3 +20,6 @@ export LS_COLORS="${LS_COLORS}:di=1;38;2;131;165;152"
 getprs() { for n in $(gh pr list -R mbarker0907/warren --json number -q '.[].number'); do gh pr view "$n" -R mbarker0907/warren --json title,body -q '"# " + .title + "\n\n" + .body' > ~/Sync/warren/prs/pr-$n.md; done; }
 alias wallreload='pkill hyprpaper; hyprpaper & disown'
 alias rm='rm -I'
+#fzf: Ctrl+R history search, Ctrl+T file picker, Alt+C jump to a folder
+eval "$(fzf --bash)"
+alias hc='nvim ~/.config/hypr/hyprland.lua'
