@@ -86,6 +86,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("wvkbd-mobintl --hidden")        -- on-screen keyboard, starts hidden
     hl.exec_cmd("waybar -c /home/mike/.config/waybar/tablet.jsonc -s /home/mike/.config/waybar/tablet.css")  -- tap button for the keyboard
     hl.exec_cmd("deskflow")                      -- share keyboard/mouse with the other machine
+    hl.exec_cmd("kitten panel --edge=background --override background_opacity=0 cava")  -- music visualiser on the desktop
 end)
 
 -- (Lan Mouse was tried instead of Deskflow, but it froze the desktop.)
@@ -399,6 +400,13 @@ hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"), { locked = true, repeating = true })
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),      { locked = true, repeating = true })
 hl.bind("XF86AudioMute",        hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"),     { locked = true })
+-- Music (cmus): media keys, plus Super+Shift shortcuts for keyboards without them
+hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("cmus-remote -u"), { locked = true })
+hl.bind("XF86AudioNext", hl.dsp.exec_cmd("cmus-remote -n"), { locked = true })
+hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("cmus-remote -r"), { locked = true })
+hl.bind(mainMod .. " + SHIFT + space",  hl.dsp.exec_cmd("cmus-remote -u"))
+hl.bind(mainMod .. " + SHIFT + period", hl.dsp.exec_cmd("cmus-remote -n"))
+hl.bind(mainMod .. " + SHIFT + comma",  hl.dsp.exec_cmd("cmus-remote -r"))
 
 -- Disabled -------------------------------------------------------------------
 -- Universal copy/paste: send_shortcut leaves keys stuck on Hyprland 0.54-0.56
