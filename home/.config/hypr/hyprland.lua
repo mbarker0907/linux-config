@@ -86,7 +86,6 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("wvkbd-mobintl --hidden")        -- on-screen keyboard, starts hidden
     hl.exec_cmd("waybar -c /home/mike/.config/waybar/tablet.jsonc -s /home/mike/.config/waybar/tablet.css")  -- tap button for the keyboard
     hl.exec_cmd("deskflow")                      -- share keyboard/mouse with the other machine
-    hl.exec_cmd("kitten panel --edge=background --override background_opacity=0 cava")  -- music visualiser on the desktop
     hl.exec_cmd("hypridle")                      -- lock + screens off when idle
 end)
 
@@ -102,6 +101,7 @@ end)
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("XCURSOR_THEME", "capitaine-cursors-light")
+hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 
 
 -----------------------
