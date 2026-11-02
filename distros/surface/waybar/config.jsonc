@@ -1,0 +1,11 @@
+{
+    "position": "top",
+    "modules-left": ["custom/term", "custom/kbd", "custom/close", "custom/float", "custom/prev", "custom/next"],
+    "modules-right": ["battery", "clock"],
+    "custom/term":  { "format": " Term ",  "on-click": "kitty", "tooltip": false },
+    "custom/kbd":   { "format": " Kbd ",   "on-click": "~/.local/bin/kbd-toggle", "tooltip": false },
+    "custom/close": { "format": " Close ", "on-click": "hyprctl dispatch 'hl.dsp.window.close()'", "tooltip": false },
+    "custom/float": { "format": " Float ", "on-click": "hyprctl dispatch 'hl.dsp.window.float({ action = \"toggle\" })'", "tooltip": false },
+    "custom/prev":  { "format": " < ",     "on-click": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"e-1\" })'", "tooltip": false },
+    "custom/next":  { "format": " > ",     "on-click": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"e+1\" })'", "tooltip": false }
+}

@@ -1,0 +1,5 @@
+#!/bin/sh
+# Comics kiosk: turn the screen to portrait, then open Komga full screen.
+# Runs inside Cage (started from the "Comics" login session).
+wlr-randr --output eDP-1 --transform 90
+exec firefox --kiosk https://dell-arch.tailf2b4a8.ts.net/

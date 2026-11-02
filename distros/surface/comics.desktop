@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=Comics
+Comment=Komga comic reader (kiosk)
+Exec=/usr/bin/start-hyprland -- --config /home/mike/.config/hypr/kiosk.lua
+Type=Application
