@@ -250,12 +250,19 @@ hl.config({
     misc = {
         force_default_wallpaper = -1,    -- 0 or 1 disables the anime mascot wallpapers
         disable_hyprland_logo   = false,
-        vrr = 2,   -- 0 = off, 1 = always, 2 = only for fullscreen windows (games)
+        vrr = 0,   -- 0 = off, 1 = always, 2 = only for fullscreen windows (games)
 
         -- Game center: a new game (RetroArch) takes over full screen from ES-DE,
         -- and slow starters (shader compiling) get more time before "not responding"
         on_focus_under_fullscreen = 1,
         anr_missed_pings          = 5,
+    },
+})
+-- Colour management (Hyprland 0.57): don't switch monitors to HDR when a fullscreen app asks.
+-- These monitors aren't set up for HDR (8-bit), so the switch caused a black screen and faded colours.
+hl.config({
+    render = {
+        cm_auto_hdr = 0,   -- 0 = disable, 1 = hdr, 2 = hdredid
     },
 })
 
