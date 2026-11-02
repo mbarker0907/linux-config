@@ -87,6 +87,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("waybar -c /home/mike/.config/waybar/tablet.jsonc -s /home/mike/.config/waybar/tablet.css")  -- tap button for the keyboard
     hl.exec_cmd("deskflow")                      -- share keyboard/mouse with the other machine
     hl.exec_cmd("kitten panel --edge=background --override background_opacity=0 cava")  -- music visualiser on the desktop
+    hl.exec_cmd("hypridle")                      -- lock + screens off when idle
 end)
 
 -- (Lan Mouse was tried instead of Deskflow, but it froze the desktop.)
@@ -161,7 +162,7 @@ hl.config({
         glow = {
             enabled        = true,
             range          = 10,
-            render_power   = 5,
+            render_power   = 4,
             color          = { colors = { rgba(forest.green, "ff"), rgba(forest.aqua, "ff"), rgba(forest.blue, "ff") }, angle = 45 },
             color_inactive = "rgba(00000000)",   -- fully transparent = no glow on inactive windows
         },
@@ -326,6 +327,9 @@ hl.bind(mainMod .. " + SHIFT + E", hl.dsp.layout("swapsplit"))     -- swap the t
 -- Windows: mouse (Super + left drag moves, Super + right drag resizes) -------
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+
+-- Lock the screen now: Super + Escape (Escape = the Caps Lock key, because of caps:swapescape)
+hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("pidof hyprlock || hyprlock"))
 
 -- Workspaces -----------------------------------------------------------------
 -- Super + 1-0 goes to a workspace, Super+Shift + 1-0 sends the window there.
