@@ -87,6 +87,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("waybar -c /home/mike/.config/waybar/tablet.jsonc -s /home/mike/.config/waybar/tablet.css")  -- tap button for the keyboard
     hl.exec_cmd("deskflow")                      -- share keyboard/mouse with the other machine
     hl.exec_cmd("hypridle")                      -- lock + screens off when idle
+    hl.exec_cmd("quickshell")                    -- dashboard (hidden until Super+D)
 end)
 
 -- (Lan Mouse was tried instead of Deskflow, but it froze the desktop.)
@@ -133,7 +134,7 @@ hl.config({
         rounding_power = 2,
 
         active_opacity   = 1.0,
-        inactive_opacity = 0.60,
+        inactive_opacity = 0.80,
 
         -- Dim unfocused windows so the active one stands out
         dim_inactive = false,
@@ -338,6 +339,9 @@ hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 -- Lock the screen now: Super + Escape (Escape = the Caps Lock key, because of caps:swapescape)
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("pidof hyprlock || hyprlock"))
+
+-- Dashboard (Quickshell): Super+D shows/hides it
+hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("qs ipc call dashboard toggle"))
 
 -- Workspaces -----------------------------------------------------------------
 -- Super + 1-0 goes to a workspace, Super+Shift + 1-0 sends the window there.
