@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# screenrec: press once to record the main monitor (asks for a name),
+# press again to stop and save.
+
+OUTPUT="HDMI-A-1"                               # the landscape monitor
+DIR="$HOME/Videos"
+STATE="${XDG_RUNTIME_DIR:-/tmp}/screenrec-file" # remembers the current file name
+
+# Already recording? Then stop it (SIGINT is the same as pressing Ctrl+C).
+if pgrep -x wf-recorder >/dev/null; then
+    pkill -INT -x wf-recorder
+    notify-send "Recording saved" "$(cat "$STATE" 2>/dev/null)"
+    exit 0
+fi
+
+# Not recording: ask for a name. Escape = cancel.
+name=$(fuzzel --dmenu --prompt-only "Recording name: ")
+[ -z "$name" ] && exit 0
+
+name=${name// /-}                               # spaces become dashes
+file="$DIR/$name-$(date +%Y%m%d-%H%M).mp4"
+mkdir -p "$DIR"
+echo "$file" > "$STATE"
+
+notify-send "Recording started" "$file"
+exec wf-recorder -o "$OUTPUT" -r 60 \
+    --audio="$(pactl get-default-sink).monitor" -f "$file"

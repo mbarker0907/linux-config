@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Start Render96 Mario 64 from its own folder (it needs its res/ and dynos/ next to it)
+cd ~/src/Render96ex/build/us_pc && exec ./sm64.us.f3dex2e

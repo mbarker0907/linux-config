@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Show/hide the drop-down terminal. If it was closed, start a new one first.
+if ! hyprctl clients | grep -q 'class: dropterm'; then
+    kitty --class dropterm & disown
+    sleep 0.3   # give the window a moment to appear in special:term
+fi
+hyprctl dispatch 'hl.dsp.workspace.toggle_special("term")'

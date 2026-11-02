@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Restart the cava desktop panel when the default audio output changes,
+# so it always listens to the device you're actually playing through.
+
+pactl subscribe | while read -r line; do
+    case "$line" in
+        *"'change' on server"*)
+            if pgrep -f 'kitten panel.*cava' >/dev/null; then
+                pkill -f 'kitten panel.*cava'
+                sleep 0.5
+                setsid -f kitten panel --edge=background --override background_opacity=0 cava >/dev/null 2>&1
+            fi
+            ;;
+    esac
+done

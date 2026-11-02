@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# cmus status hook: show the cava desktop visualiser while music plays, hide it otherwise.
+# cmus runs this on every status change, passing "key value" pairs, e.g.:
+#   status playing file /home/mike/Music/song.mp3 artist Ratatat ...
+# Enable in cmus with:  :set status_display_program=/home/mike/.local/bin/cmus-cava
+
+status=""
+while [ "$#" -ge 2 ]; do
+    if [ "$1" = "status" ]; then
+        status="$2"
+    fi
+    shift 2
+done
+
+case "$status" in
+    playing)
+        # Start the panel only if it isn't already running
+        if ! pgrep -f 'kitten panel.*cava' >/dev/null; then
+            setsid -f kitten panel --edge=background --override background_opacity=0 cava >/dev/null 2>&1
+        fi
+        ;;
+    paused|stopped)
+        pkill -f 'kitten panel.*cava'
+        ;;
+esac
