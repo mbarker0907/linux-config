@@ -133,11 +133,11 @@ hl.config({
         rounding_power = 2,
 
         active_opacity   = 1.0,
-        inactive_opacity = 1.0,
+        inactive_opacity = 0.60,
 
         -- Dim unfocused windows so the active one stands out
-        dim_inactive = true,
-        dim_strength = 0.15,
+        dim_inactive = false,
+        dim_strength = 0.08,
         dim_special  = 0.4,    -- dim the screen behind the scratchpad
 
         -- Shadows in Everforest's darkest background (232a2e) instead of pure black: softer
@@ -250,7 +250,7 @@ hl.config({
     misc = {
         force_default_wallpaper = -1,    -- 0 or 1 disables the anime mascot wallpapers
         disable_hyprland_logo   = false,
-        vrr = 0,   -- 0 = off, 1 = always, 2 = only for fullscreen windows (games)
+        vrr = 2,   -- 0 = off, 1 = always, 2 = only for fullscreen windows (games)
 
         -- Game center: a new game (RetroArch) takes over full screen from ES-DE,
         -- and slow starters (shader compiling) get more time before "not responding"
