@@ -1,0 +1,21 @@
+# mako: Everforest notification pop-ups
+font=JetBrainsMono Nerd Font 11
+background-color=#2d353bee
+text-color=#d3c6aa
+border-color=#a7c080
+border-size=2
+border-radius=10
+padding=12
+margin=12
+width=360
+anchor=top-right
+default-timeout=5000
+
+# Low priority: calm blue border
+[urgency=low]
+border-color=#7fbbb3
+
+# Critical: red border, stays until you dismiss it
+[urgency=critical]
+border-color=#e67e80
+default-timeout=0
