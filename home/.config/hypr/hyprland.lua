@@ -46,7 +46,7 @@ hl.monitor({
 
 -- Portrait monitor (Dell), rotated 90 degrees
 hl.monitor({
-    output    = "DP-2",
+    output    = "DP-1",
     mode      = "preferred",
     position  = "1920x-400",
     scale     = "auto",
@@ -548,7 +548,7 @@ hl.window_rule({
 hl.window_rule({
     name    = "azahar-bottom-screen",
     match   = { class = "^org.azahar_emu.Azahar$", title = ".*Secondary Window.*" },
-    monitor = "DP-2 silent",
+    monitor = "DP-1 silent",
 })
 
 
@@ -565,7 +565,7 @@ end
 
 -- Portrait monitor: workspaces 6-9 (right hand)
 for i = 6, 9 do
-    hl.workspace_rule({ workspace = tostring(i), monitor = "DP-2", default = (i == 6) })
+    hl.workspace_rule({ workspace = tostring(i), monitor = "DP-1", default = (i == 6) })
 end
 
 -- Workspace 10 (Super+0), home of the game center: on the main monitor (HDMI-A-1).
