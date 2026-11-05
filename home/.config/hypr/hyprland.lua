@@ -38,8 +38,8 @@ end
 
 -- Main monitor (ASRock), landscape
 hl.monitor({
-    output   = "HDMI-A-1",
-    mode     = "1920x1080@120.00Hz",
+    output   = "desc:ASR PG25FFT",
+    mode     = "1920x1080@180.00Hz",
     position = "0x0",
     scale    = "auto",
 })
@@ -51,6 +51,7 @@ hl.monitor({
     position  = "1920x-400",
     scale     = "auto",
     transform = 1,
+    disabled = true,
 })
 
 -- Laptop panel: off while the portrait monitor is on the desk.
@@ -560,7 +561,7 @@ hl.window_rule({
 
 -- Main monitor: workspaces 1-5 (left hand)
 for i = 1, 5 do
-    hl.workspace_rule({ workspace = tostring(i), monitor = "HDMI-A-1", default = (i == 1) })
+    hl.workspace_rule({ workspace = tostring(i), monitor = "desc:ASR PG25FFT", default = (i == 1) })
 end
 
 -- Portrait monitor: workspaces 6-9 (right hand)
@@ -568,6 +569,6 @@ for i = 6, 9 do
     hl.workspace_rule({ workspace = tostring(i), monitor = "DP-1", default = (i == 6) })
 end
 
--- Workspace 10 (Super+0), home of the game center: on the main monitor (HDMI-A-1).
+-- Workspace 10 (Super+0), home of the game center: on the main monitor (desc:ASR PG25FFT).
 -- When the TV is connected again, put its output name here (check with: hyprctl monitors).
-hl.workspace_rule({ workspace = "10", monitor = "HDMI-A-1" })
+hl.workspace_rule({ workspace = "10", monitor = "desc:ASR PG25FFT" })
