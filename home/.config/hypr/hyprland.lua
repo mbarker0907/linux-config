@@ -368,6 +368,13 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 -- Cheat sheet popup (Super + /): / searches, q closes
 hl.bind(mainMod .. " + slash", hl.dsp.exec_cmd("kitty --class cheatsheet -e less -i /home/mike/linux-config/cheatsheet.md"))
 
+-- Study area (Super + N): Yazi in ~/reading on the portrait monitor (workspace 8),
+-- with its own settings (~/.config/yazi-study), so normal Yazi is unchanged
+hl.bind(mainMod .. " + N", function()
+    hl.dispatch(hl.dsp.focus({ workspace = 8 }))
+    hl.dispatch(hl.dsp.exec_cmd("kitty --class study -e env YAZI_CONFIG_HOME=/home/mike/.config/yazi-study yazi /home/mike/reading"))
+end)
+
 -- Screen recording on/off (asks for a name; saves to ~/Videos)
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("/home/mike/.local/bin/screenrec"))
 
