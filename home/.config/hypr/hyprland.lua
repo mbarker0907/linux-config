@@ -40,7 +40,7 @@ end
 hl.monitor({
     output   = "desc:ASR PG25FFT",
     mode     = "1920x1080@180.00Hz",
-    position = "0x0",
+    position = "1080x0",
     scale    = "auto",
 })
 
@@ -48,10 +48,10 @@ hl.monitor({
 hl.monitor({
     output    = "DP-1",
     mode      = "preferred",
-    position  = "1920x-400",
+    position  = "0x-420",
     scale     = "auto",
     transform = 1,
-    disabled = true,
+    --disabled = true,
 })
 
 -- Laptop panel: off while the portrait monitor is on the desk.
