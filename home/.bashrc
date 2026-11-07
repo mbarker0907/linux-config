@@ -23,3 +23,7 @@ alias rm='rm -I'
 #fzf: Ctrl+R history search, Ctrl+T file picker, Alt+C jump to a folder
 eval "$(fzf --bash)"
 alias hc='nvim ~/.config/hypr/hyprland.lua'
+
+# Use Neovim whenever a program asks for an editor (glow config, git commit, crontab -e...)
+export EDITOR=nvim
+export VISUAL=nvim
