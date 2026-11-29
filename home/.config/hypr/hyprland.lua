@@ -40,18 +40,20 @@ end
 hl.monitor({
     output   = "desc:ASR PG25FFT",
     mode     = "1920x1080@180.00Hz",
-    position = "1080x0",
+    position = "0x0",
     scale    = "auto",
+   -- disabled = true,
 })
 
 -- Portrait monitor (Dell), rotated 90 degrees
 hl.monitor({
     output    = "DP-1",
     mode      = "preferred",
-    position  = "0x-420",
+    position  = "1920x-625",
     scale     = "auto",
     transform = 1,
-    --disabled = true,
+
+-- disabled = true,
 })
 
 -- Laptop panel: off while the portrait monitor is on the desk.
@@ -159,6 +161,17 @@ hl.config({
             passes   = 3,
             vibrancy = 0.2,
             popups   = true,
+            new_optimizations = true,
+            xray = true,
+        },
+
+        wobble = {
+            enabled    = true,
+            mesh       = 8,
+            stiffness  = 200,
+            damping    = 12,
+            mass       = 1,
+            intensity  = 0.15,
         },
 
         -- Soft inner glow on the active window, in the same colours as the border
@@ -396,14 +409,13 @@ end)
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd('chromium --app="https://web.whatsapp.com/" --no-first-run --no-default-browser-check'))
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd('chromium --app="https://trainingportal.linuxfoundation.org/learn/course/introduction-to-linux-lfs101" --no-first-run'))
 
--- Offline Wikipedia on the portrait monitor (workspace 7)
+-- Offline Wikipedia on the portrait monitor (workspace 7), in the normal Firefox profile
 hl.bind(mainMod .. " + SHIFT + K", function()
     hl.dispatch(hl.dsp.focus({ workspace = 7 }))
-    hl.dispatch(hl.dsp.exec_cmd("firefox -P kiwix --no-remote http://localhost:8080"))
+    hl.dispatch(hl.dsp.exec_cmd("firefox --new-window http://localhost:8080"))
 end)
 -- Offline Wikipedia on whatever workspace has focus (laptop panel, cafe)
-hl.bind(mainMod .. " + CTRL + SHIFT + K", hl.dsp.exec_cmd("firefox -P kiwix --no-remote http://localhost:8080"))
-
+hl.bind(mainMod .. " + CTRL + SHIFT + K", hl.dsp.exec_cmd("firefox --new-window http://localhost:8080"))
 -- Komga comic library (opens in the default Firefox, the laptop-panel browser)
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("firefox http://localhost:25600"))
 
