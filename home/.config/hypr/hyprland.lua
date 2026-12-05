@@ -88,7 +88,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("iio-hyprland")                  -- rotate the laptop panel (eDP-1) with the tilt sensor
     hl.exec_cmd("wvkbd-mobintl --hidden")        -- on-screen keyboard, starts hidden
     hl.exec_cmd("waybar -c /home/mike/.config/waybar/tablet.jsonc -s /home/mike/.config/waybar/tablet.css")  -- tap button for the keyboard
-    hl.exec_cmd("deskflow")                      -- share keyboard/mouse with the other machine
+    -- hl.exec_cmd("deskflow")                      -- share keyboard/mouse with the other machine
     hl.exec_cmd("hypridle")                      -- lock + screens off when idle
     hl.exec_cmd("quickshell")                    -- dashboard (hidden until Super+D)
 end)
